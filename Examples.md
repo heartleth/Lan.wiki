@@ -146,7 +146,6 @@ PART conj
 -->
 
 PART Ion
-
 (+)
 (2+)
 (3+)
@@ -154,4 +153,7 @@ PART Ion
 (-)
 (2-)
 (3-)
+
+PART numeric
+...
 ```
