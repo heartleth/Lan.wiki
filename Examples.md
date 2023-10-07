@@ -128,7 +128,7 @@ PART Substance
 END
 
 PART Number
-    RULE n  *numeric ?$Number
+    RULE n  |>*numeric
 END
 ```
 
