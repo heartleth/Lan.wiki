@@ -6,7 +6,8 @@ Welcome to the Lan wiki!
 
 # 쓰는법
 
-`lan --doc 문장들.txt --spec lan파일.lan --dict dictionary파일.dic
+    lan 문장들.txt --spec lan파일.lan --dict dictionary파일.dic --multiline
+    lan 문장들.txt --spec lan파일.lan --dict dictionary파일.dic
 
 # Lan 문법
 
