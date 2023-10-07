@@ -9,6 +9,10 @@ Welcome to the Lan wiki!
     lan 문장들.txt --spec lan파일.lan --dict dictionary파일.dic --multiline
     lan 문장들.txt --spec lan파일.lan --dict dictionary파일.dic
 
+# 예제
+
+[[Examples]]
+
 # Lan 문법
 
     PART main
